@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+data/raw/*
+data/processed/*
+
+# Model artifacts
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environment
+.env
