@@ -1,0 +1,23 @@
+
+# Core deep learning
+torch>=2.5.0
+
+# Numerical computing
+numpy>=1.26.0
+
+# Data handling
+pandas>=2.2.0
+
+# Visualization
+matplotlib>=3.9.0
+tqdm>=4.66.0
+
+# Tokenization utilities (for later BPE experiments)
+tiktoken>=0.8.0
+
+# Testing
+pytest>=8.0.0
+
+# Jupyter experimentation
+jupyterlab>=4.2.0
+ipykernel>=6.29.0
